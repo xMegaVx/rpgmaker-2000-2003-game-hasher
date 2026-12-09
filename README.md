@@ -37,4 +37,4 @@ UTF-8 filename | null byte (0x00) | file size (8-byte little-endian) | raw file 
 
 4. Output the resulting MD5 hash as a 32-character lowercase hex string.
 
-For RPG_RT.lmt, the program creates a simplified payload containing only the essentials: starting positions (map ID, X, and Y) for the player and vehicles, map and area IDs, types, parent IDs, and bounds, plus save/escape/teleport permissions, encounter groups, and each map’s encounter rate. It then saves the size of this trimmed payload into the record.
+For `RPG_RT.lmt`, the program creates a simplified payload containing only the essentials: starting positions (map ID, X, and Y) for the player and vehicles, map and area IDs, types, parent IDs, and bounds, plus save/escape/teleport permissions, encounter groups, and each map’s encounter rate. It then saves the size of this trimmed payload into the record.
