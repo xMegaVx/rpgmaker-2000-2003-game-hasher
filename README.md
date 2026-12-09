@@ -19,7 +19,7 @@ Running it inside the folder for vgperson's English translation of *Ib* (v1.07) 
 
 ```text
 Game: Ib
-Hash: d3233e1bb510d20288ae978756db9cb9
+Hash: 7cfd429bd71fc21a93da9aae53ca72c1
 ```
 
 The `Game:` line simply grabs `GameTitle` from `RPG_RT.ini` (or falls back to `Unknown` if it's missing). 
